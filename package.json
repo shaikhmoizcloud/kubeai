@@ -1,0 +1,20 @@
+
+{
+  "name": "self-healing-ai-devops",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gemini-powered self-healing DevOps platform for AWS EKS and Terraform",
+  "scripts": {
+    "start": "node agent/src/gemini-smoke.js",
+    "check": "node --check agent/src/gemini-smoke.js",
+    "test": "npm run check"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@google/genai": "3.7.0"
+  }
+}
+
